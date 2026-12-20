@@ -42,6 +42,7 @@ const CATEGORIES = [
   { value: "soul",      label: "Vegan Soul Food",          color: "#3F6B3A", icon: "herb" },
   { value: "armenian",  label: "Armenian",                 color: "#7A3B57", icon: "grain" },
   { value: "levant",    label: "Lebanese & North African", color: "#C68A2E", icon: "citrus" },
+  { value: "american",  label: "American",                 color: "#3E5C8A", icon: "skewer" },
 ];
 
 const CAT_BY_VALUE = Object.fromEntries(CATEGORIES.map(c => [c.value, c]));
@@ -61,6 +62,7 @@ const SUBCATEGORIES = {
   soul: ["Fried \"Chicken\"", "Mac and Cheese", "Collard Greens", "Cornbread"],
   armenian: ["Kebab", "Lavash", "Dolma", "Pilaf"],
   levant: ["Tagine", "Couscous", "Mezze Spread", "Kibbeh"],
+  american: ["Burgers", "Hotdogs", "BBQ Ribs", "Mac and Cheese"],
 };
 
 // ===== Icon paths (simple original line glyphs, 24x24, stroke=currentColor) =====

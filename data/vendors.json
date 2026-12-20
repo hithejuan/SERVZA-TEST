@@ -1,5 +1,20 @@
 [
   {
+    "id": "testing-page",
+    "name": "Testing Page",
+    "neighborhood": "Koreatown",
+    "category": "american",
+    "price": 15,
+    "desc": "Classic American hotdogs with a mexican twist",
+    "dishes": ["Hotdogs", "Burgers"],
+    "days": ["Fri", "Sat", "Sun"],
+    "blackout": [],
+    "email": "juanbrito0828@gmail.com",
+    "photos": [
+      { "url": "https://f4jxpmhxfffq21ds.public.blob.vercel-storage.com/vendor-applications/1797789121652-test_image_.jpg", "caption": "hotdog tray where food is cooked" }
+    ]
+  },
+  {
     "id": "sunset-mole-co",
     "name": "Sunset Mole Co.",
     "neighborhood": "Boyle Heights",
