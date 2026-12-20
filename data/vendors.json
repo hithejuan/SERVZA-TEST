@@ -1,11 +1,11 @@
 [
   {
-    "id": "testing-page",
-    "name": "Testing Page",
+    "id": "example-listing",
+    "name": "Example Listing",
     "neighborhood": "Koreatown",
     "category": "american",
     "price": 15,
-    "desc": "Classic American hotdogs with a mexican twist",
+    "desc": "This is a sample listing, shown to vendors so they can see what their own page would look like. Classic American hotdogs with a mexican twist.",
     "dishes": ["Hotdogs", "Burgers"],
     "days": ["Fri", "Sat", "Sun"],
     "blackout": [],
